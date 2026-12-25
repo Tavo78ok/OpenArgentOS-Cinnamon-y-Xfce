@@ -84,14 +84,14 @@ Las imágenes ISO oficiales, listas para grabar en un pendrive (con Ventoy, Rufu
 
 | Edición  | Descarga | SHA256 |
 | -------- | -------- | ------ |
-| Cinnamon | [Descarger](https://www.mediafire.com/file/ci1697qndx5pmqw/openargentos-cinnamon-v1.2.iso/file) | `2392a0f81df0e131167a02a130d28df5f9f5dcbf72239b163e8d846bee1df941` |
-| Xfce     | [Descargar](https://www.mediafire.com/file/h07soh1eo4q3uhu/openargentos-xfce-v1.2.iso/file) | `a287b6ff64e94b9ceb5b20e26e12e12b999ec5f558f7ad06a098f620fb0cc8bc` |
+| Cinnamon | [Descarger](https://www.mediafire.com/file/02xok8dpe4aqyzw/openargentos-cinnamon-v1.3.0.iso/file) | `a07af2cd89cbc72095045fa2b99bfb9fc74476a35905ca2ae9985d396153a49e` |
+| Xfce     | [Descargar](https://www.mediafire.com/file/sccaxyhzjh40u3d/openargentos-xfce-V1.3.0.iso/file) | `21c86b4e688ee83b6c0228eb60d6608cb9dea2ed9fa46c0cf0bd0383124995e1` |
 
 ## Nuevo: 
 
 * Enlaces torrent en la sección de release, para una descarga más rápida y segura
 
-* Kernel 7.1.13 para una mayor compatibilidad con hardware mas reciente y todas las novedades y mejoras que trae este kernel
+* Kernel 6.12.122 LTS para una mayor compatibilidad con hardware reciente y mas antiguo
 
 * Argent Opendash Qt5 Edition, ahora forma paret del entorno Cinnamon, ya que la version Gtk4 solia traer freezes en el sistema
 
