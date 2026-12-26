@@ -5,24 +5,17 @@
 Combinando la estética cuidada y moderna de **Cinnamon** con la eficiencia extrema de **Xfce**, OpenArgentOS está diseñada tanto para maximizar el rendimiento en equipos con recursos moderados como para brindar fluidez total en sistemas modernos.
 
 * Edicion Cinnamon
+<img width="1440" height="900" alt="wallpaper cinnamon" src="https://github.com/user-attachments/assets/28c363dc-2680-4c41-bbf2-8c6f537b02c3" />
 
-<img width="1440" height="900" alt="Captura de pantalla de 2026-09-29 16-43-57" src="https://github.com/user-attachments/assets/b2823e06-6a09-4315-932c-221c72b8f6b3" />
+<img width="1440" height="900" alt="wallpaper3" src="https://github.com/user-attachments/assets/2a90d712-9d1c-4030-ab70-60fbe2a9a945" />
 
-<img width="1440" height="900" alt="Captura de pantalla de 2026-09-29 16-44-29" src="https://github.com/user-attachments/assets/b41b47fb-6841-420f-808b-63c752b39922" />
-
-<img width="1440" height="900" alt="Captura de pantalla de 2026-09-29 16-45-01" src="https://github.com/user-attachments/assets/8a07a02e-226c-4f2a-a43a-ff8bcb37a352" />
-
-<img width="1440" height="900" alt="Captura de pantalla de 2026-09-29 16-46-01" src="https://github.com/user-attachments/assets/c9427619-0c31-4e07-80ef-d7d35de53718" />
+<img width="1440" height="900" alt="wallpaper2" src="https://github.com/user-attachments/assets/3b9d999d-fe31-4314-90b5-6a1bd7952d16" />
 
 * Edicion Xfce
 
-<img width="1440" height="900" alt="Captura de pantalla_2026-09-29_16-57-17" src="https://github.com/user-attachments/assets/d8e5b075-4720-4aeb-8538-ef8f39f95c59" />
-
-<img width="1440" height="900" alt="Captura de pantalla_2026-09-29_16-56-11" src="https://github.com/user-attachments/assets/dd2de3f0-f056-4b8a-bd5d-1fd29447f005" />
-
-<img width="1440" height="900" alt="Captura de pantalla_2026-09-29_16-56-45" src="https://github.com/user-attachments/assets/3ec7ef0d-045d-4a95-bc02-cac643e46d32" />
-
-<img width="1440" height="900" alt="Captura de pantalla_2026-09-29_16-58-11" src="https://github.com/user-attachments/assets/ce4f95ed-7b4e-4f31-aa23-9fb0a189ca1f" />
+<img width="1440" height="900" alt="wallpaper-xfce2-1 3 0 png" src="https://github.com/user-attachments/assets/9405ddc9-377e-4e43-ac10-81c244814305" />
+<img width="1440" height="900" alt="wallpaper-xfce3-1 3 0 png png" src="https://github.com/user-attachments/assets/40de735c-19e4-4138-8dbb-b2b2465359ea" />
+<img width="1440" height="900" alt="wallpaper-xfce-1 3 0" src="https://github.com/user-attachments/assets/b1897935-b925-4322-a827-9e6bea046547" />
 
 ---
 
