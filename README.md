@@ -92,11 +92,11 @@ Las imágenes ISO oficiales, listas para grabar en un pendrive (con Ventoy, Rufu
 
 * Argent Multimedia Player, un centro multimedia para reproducir musica o video local, IPTV para cargar tus listas m3u8, YouTube, para ver y descargar videos de YouTube ya sea la música 🎵 o el video completo 
 
-*Argen Code: un editor de código para trabajar con tu código 
+* Argen Code: un editor de código para trabajar con tu código 
 
-*OpenArgentOS kernel Mánager: una aplicación muy completa para gestionar todo lo relacionado al kernel, pudiendo gestionar el instalado, descargar uno más reciente, y muchas funciones más....
+* OpenArgentOS kernel Mánager: una aplicación muy completa para gestionar todo lo relacionado al kernel, pudiendo gestionar el instalado, descargar uno más reciente, y muchas funciones más....
 
-*Argent Store: una tienda alternativa para ver las Argent Apps, aplicaciones más conocidas, flatpack y la posibilidad de instalar appimages
+* Argent Store: una tienda alternativa para ver las Argent Apps, aplicaciones más conocidas, flatpack y la posibilidad de instalar appimages
 
 ### 💡 Tip de seguridad
 
