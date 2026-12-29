@@ -84,11 +84,19 @@ Las imágenes ISO oficiales, listas para grabar en un pendrive (con Ventoy, Rufu
 
 * Enlaces torrent en la sección de release, para una descarga más rápida y segura
 
-* Kernel 6.12.122 LTS para una mayor compatibilidad con hardware reciente y mas antiguo
+* Kernel 6.12.122 LTS para una mayor compatibilidad y estabilidad, pudiendo actualizar a uno más moderno con OpenArgentOS kernel Mánager 
 
-* Argent Opendash Qt5 Edition, ahora forma paret del entorno Cinnamon, ya que la version Gtk4 solia traer freezes en el sistema
+* Argent Opendash Gtk4 Libadwaita, un monitor y administrador del sistema con muchas funciones 
 
 * Argent Music Player ahora no se olvida del tema elegido
+
+* Argent Multimedia Player, un centro multimedia para reproducir musica o video local, IPTV para cargar tus listas m3u8, YouTube, para ver y descargar videos de YouTube ya sea la música 🎵 o el video completo 
+
+*Argen Code: un editor de código para trabajar con tu código 
+
+*OpenArgentOS kernel Mánager: una aplicación muy completa para gestionar todo lo relacionado al kernel, pudiendo gestionar el instalado, descargar uno más reciente, y muchas funciones más....
+
+*Argent Store: una tienda alternativa para ver las Argent Apps, aplicaciones más conocidas, flatpack y la posibilidad de instalar appimages
 
 ### 💡 Tip de seguridad
 
